@@ -1,0 +1,38 @@
+<%- include('partials/header') %>
+
+<div class="container page-content">
+    <h1>Jobs & Opportunities</h1>
+    <p>Find current vacancies and tender opportunities within the Khaudum North Complex.</p>
+
+    <div class="job-listing">
+        <h3>Conservancy Field Officer</h3>
+        <p><strong>Location:</strong> George Mukoya Conservancy</p>
+        <p><strong>Description:</strong> We are seeking a dedicated Field Officer to assist with daily conservation and monitoring activities. A strong passion for wildlife is required.</p>
+        
+        <h4>Apply Now</h4>
+        <!-- This form submits to the '/job-apply' route in server.js -->
+        <form action="/job-apply" method="POST" class="styled-form">
+            <input type="hidden" name="jobTitle" value="Conservancy Field Officer">
+            
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="fullName" required>
+            
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required>
+            
+            <label for="cv">Upload CV (conceptual):</label>
+            <input type="file" id="cv" name="cv">
+            
+            <button type="submit">Submit Application</button>
+        </form>
+    </div>
+
+     <div class="job-listing">
+        <h3>Administrative Assistant</h3>
+        <p><strong>Location:</strong> Muduva Nyangana Conservancy</p>
+        <p><strong>Description:</strong> Part-time administrative role to support the management team. Good organizational skills are essential.</p>
+        <button onclick="alert('Application form would be here.')">Apply</button>
+    </div>
+</div>
+
+<%- include('partials/footer') %>

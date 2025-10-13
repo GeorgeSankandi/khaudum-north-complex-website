@@ -1,0 +1,79 @@
+<%- include('partials/header') %>
+
+<main>
+    <div class="container news-page-container">
+        <div class="news-header" data-aos="fade-up">
+            <h1>News & Updates</h1>
+            <p>The latest articles, events, and announcements from the Khaudum North Complex.</p>
+        </div>
+
+        <div class="well news-controls" data-aos="fade-up">
+            <div class="btn-group">
+                <a href="#" id="list" class="btn btn-default btn-sm"><i class="fas fa-bars me-1"></i>List</a> 
+                <a href="#" id="grid" class="btn btn-default btn-sm active"><i class="fas fa-th-large me-1"></i>Grid</a>
+            </div>
+        </div>
+
+        <div id="products" class="row">
+            <!-- News Item 1 -->
+            <div class="news-item col-12 col-md-6 col-lg-4 col-xl-3" data-aos="fade-up">
+                <div class="thumbnail">
+                    <img class="group list-group-image" src="https://images.pexels.com/photos/8867432/pexels-photo-8867432.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Community meeting" />
+                    <div class="tag">Community</div>
+                    <div class="caption">
+                        <h4 class="news-title">Community Meeting on New Water Point Development</h4>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <p class="news-date mb-0">Oct 15, 2025</p>
+                            <a class="btn btn-details" href="#">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- News Item 2 -->
+            <div class="news-item col-12 col-md-6 col-lg-4 col-xl-3" data-aos="fade-up" data-aos-delay="100">
+                <div class="thumbnail">
+                    <img class="group list-group-image" src="https://images.pexels.com/photos/1460027/pexels-photo-1460027.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Wildlife count" />
+                    <div class="tag">Conservation</div>
+                    <div class="caption">
+                        <h4 class="news-title">Annual Game Count Shows Promising Growth in Key Species</h4>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <p class="news-date mb-0">Oct 05, 2025</p>
+                            <a class="btn btn-details" href="#">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- News Item 3 -->
+            <div class="news-item col-12 col-md-6 col-lg-4 col-xl-3" data-aos="fade-up" data-aos-delay="200">
+                <div class="thumbnail">
+                    <img class="group list-group-image" src="https://images.pexels.com/photos/8613089/pexels-photo-8613089.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Youth crafts" />
+                    <div class="tag">Empowerment</div>
+                    <div class="caption">
+                        <h4 class="news-title">Youth Craft Market a Resounding Success for Local Entrepreneurs</h4>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <p class="news-date mb-0">Sep 28, 2025</p>
+                            <a class="btn btn-details" href="#">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+             <!-- News Item 4 -->
+            <div class="news-item col-12 col-md-6 col-lg-4 col-xl-3" data-aos="fade-up" data-aos-delay="300">
+                <div class="thumbnail">
+                    <img class="group list-group-image" src="https://images.pexels.com/photos/1660603/pexels-photo-1660603.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Ranger patrol" />
+                    <div class="tag">Conservation</div>
+                    <div class="caption">
+                        <h4 class="news-title">New Anti-Poaching Patrol Unit Deployed in Muduva Nyangana</h4>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <p class="news-date mb-0">Sep 15, 2025</p>
+                            <a class="btn btn-details" href="#">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Add more news items as needed -->
+        </div>
+    </div>
+</main>
+
+<%- include('partials/footer') %>
